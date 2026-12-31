@@ -1,0 +1,8 @@
+{
+  "name": "MetaVision Guide",
+  "short_name": "MetaVision",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b"
+}
